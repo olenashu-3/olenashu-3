@@ -59,13 +59,21 @@ Git · GitHub · Jupyter Notebook · VS Code · Conda
 
 ## 🚀 Featured Projects
 
-### 📊 ENIAC × Magist — SQL & Tableau Business Analysis
+### 🤖 Velox Foods — AI-Powered Sentiment Analysis
 
-Business analysis of e-commerce and logistics data to evaluate whether Magist could support ENIAC's potential expansion into Brazil.
+Built an AI workflow for aspect-based sentiment analysis, benchmarking five LLMs across local and cloud environments to evaluate accuracy, performance and cost.
 
-**SQL · Python · Tableau**
+**Python · LLMs · Ollama · Groq · Anthropic · Pandas**
 
-[View project →](https://github.com/olenashu-3/eniac-magist-sql-tableau)
+[View project →](https://github.com/olenashu-3/velox-sentiment-analysis)
+
+### 🐝 Bee Haven — Azure Data Engineering
+
+An educational data pipeline combining hive activity and weather data using Azure Data Lake Storage Gen2, Azure Data Factory and Synapse Analytics.
+
+**Azure · Python · Data Engineering · Parquet**
+
+[View project →](https://github.com/olenashu-3/bee-haven-azure-data-engineering)
 
 ### 📚 Liane's Library
 
@@ -75,13 +83,13 @@ A practical library management application combining a MySQL database with a Str
 
 [View project →](https://github.com/olenashu-3/your-library-app)
 
-### 🐝 Bee Haven — Azure Data Engineering
+### 📊 ENIAC × Magist — SQL & Tableau Business Analysis
 
-An educational data pipeline combining hive activity and weather data using Azure Data Lake Storage Gen2, Azure Data Factory and Synapse Analytics.
+Business analysis of e-commerce and logistics data to evaluate whether Magist could support ENIAC's potential expansion into Brazil.
 
-**Azure · Python · Data Engineering · Parquet**
+**SQL · Python · Tableau**
 
-[View project →](https://github.com/olenashu-3/bee-haven-azure-data-engineering)
+[View project →](https://github.com/olenashu-3/eniac-magist-sql-tableau)
 
 ## 🎓 Currently Learning
 
